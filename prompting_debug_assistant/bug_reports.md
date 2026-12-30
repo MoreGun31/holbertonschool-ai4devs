@@ -42,5 +42,5 @@
 - **Root Cause**: `itemPrice` was passed as a string (`"100"`), so JavaScript's `+` operator coerced `itemTax` (`15`) to a string and returned `"10015"` instead of `115`.
 - **Resolution**:
   - *AI Suggestion*: Explicitly convert both inputs using `Number(price) + Number(tax)` inside `addTotal`.
-  - *Manual Edit*: None.
+  - *Manual Edit*: Manually verified the output with `node bug5_fixed.js` (`Total price: 115`) and kept the `printReceipt` formatting intact so both string and numeric inputs produce a valid numeric sum.
 - **Lesson Learned**: In dynamically typed languages like JavaScript, explicitly validate or coerce data types before performing arithmetic operations.
