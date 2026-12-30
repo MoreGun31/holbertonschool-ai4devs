@@ -1,29 +1,29 @@
 ## Bug 1 – bug1_fixed.py
-- **Input**: `[10, 20, 30, 40, 50], n=3` (and edge cases `n=5`, `n=10`)
-- **Expected Output**: `[30, 40, 50]` (and `[10, 20, 30, 40, 50]` for both `n=5` and `n=10`)
-- **Actual Output**: `[30, 40, 50]`, `[10, 20, 30, 40, 50]`, `[10, 20, 30, 40, 50]` ✅
-- **Manual Tweaks**: Used `max(0, len(items) - n)` to safely handle `n > len(items)`.
+- **Test Command**: `python3 bug1_fixed.py`
+- **Test Case 1**: Input `[10, 20, 30, 40, 50], n=3` | Expected: `[30, 40, 50]` | Actual: `[30, 40, 50]`
+- **Test Case 2**: Input `[10, 20, 30, 40, 50], n=5` | Expected: `[10, 20, 30, 40, 50]` | Actual: `[10, 20, 30, 40, 50]`
+- **Test Case 3**: Input `[10, 20, 30, 40, 50], n=10` | Expected: `[10, 20, 30, 40, 50]` | Actual: `[10, 20, 30, 40, 50]`
+- **Status**: Fix works: ✔ (All test cases passed)
 
 ## Bug 2 – bug2_fixed.js
-- **Input**: `[85, 90, 78, 92]` and `[]`
-- **Expected Output**: `Average: 86.25` and `Empty Average: 0`
-- **Actual Output**: `Average: 86.25` and `Empty Average: 0` ✅
-- **Manual Tweaks**: None.
+- **Test Command**: `node bug2_fixed.js`
+- **Test Case 1**: Input `[85, 90, 78, 92]` | Expected: `Average: 86.25` | Actual: `Average: 86.25`
+- **Test Case 2**: Input `[]` | Expected: `Empty Average: 0` | Actual: `Empty Average: 0`
+- **Status**: Fix works: ✔ (All test cases passed)
 
 ## Bug 3 – bug3_fixed.c
-- **Input**: `value = 4` and `value = 7`
-- **Expected Output**: `4 is even` and `7 is odd`
-- **Actual Output**: `4 is even` and `7 is odd` ✅
-- **Manual Tweaks**: Added a second test case (`7`) to verify odd number handling.
+- **Test Command**: `gcc bug3_fixed.c -o bug3_fixed && ./bug3_fixed`
+- **Test Case 1**: Input `value = 4` | Expected: `4 is even` | Actual: `4 is even`
+- **Test Case 2**: Input `value = 7` | Expected: `7 is odd` | Actual: `7 is odd`
+- **Status**: Fix works: ✔ (Compiled without errors and all test cases passed)
 
 ## Bug 4 – bug4_fixed.py
-- **Input**: `[2, 4, 10, 20]` and `[0, 5, 10, 20]`
-- **Expected Output**: `[1.0, 2.0, 5.0, 10.0]` and a handled `ValueError` for division by zero
-- **Actual Output**: `[1.0, 2.0, 5.0, 10.0]` and `Caught expected error: Cannot divide by zero: minimum value is 0.` ✅
-- **Manual Tweaks**: Added an empty list check alongside the zero-division check.
+- **Test Command**: `python3 bug4_fixed.py`
+- **Test Case 1**: Input `[2, 4, 10, 20]` | Expected: `[1.0, 2.0, 5.0, 10.0]` | Actual: `[1.0, 2.0, 5.0, 10.0]`
+- **Test Case 2**: Input `[0, 5, 10, 20]` | Expected: `Caught expected error: Cannot divide by zero: minimum value is 0.` | Actual: `Caught expected error: Cannot divide by zero: minimum value is 0.`
+- **Status**: Fix works: ✔ (Zero division handled cleanly and all test cases passed)
 
 ## Bug 5 – bug5_fixed.js
-- **Input**: `itemPrice = "100"`, `itemTax = 15`
-- **Expected Output**: `Total price: 115`
-- **Actual Output**: `Total price: 115` ✅
-- **Manual Tweaks**: None.
+- **Test Command**: `node bug5_fixed.js`
+- **Test Case 1**: Input `itemPrice = "100", itemTax = 15` | Expected: `Total price: 115` | Actual: `Total price: 115`
+- **Status**: Fix works: ✔ (Numeric addition verified and test case passed)
